@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+cnapp.db
+cnapp.db-shm
+cnapp.db-wal
